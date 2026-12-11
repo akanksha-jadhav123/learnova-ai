@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+python-multipart
+sqlalchemy
+alembic
+psycopg2-binary
+pymupdf
+sentence-transformers
+chromadb
+python-dotenv
